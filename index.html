@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorap - Catálogo y Ofertas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold tracking-wider" href="#">
+                <span class="text-white">MOTO</span><span class="text-warning">RAP</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link px-3" href="#motos">Motos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#cascos">Cascos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 btn-oferta" href="#ofertas">Ofertas 🔥</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section d-flex align-items-center text-center text-white">
+        <div class="container">
+            <h1 class="display-4 fw-black text-uppercase mb-3">Encuentra la moto de tus sueños y el mejor equipamiento</h1>
+            <p class="lead text-light mb-4 max-w-2xl mx-auto">Modelos exclusivos, precios imbatibles y ofertas semanales con garantía certificada de Motorap.</p>
+            <a href="#ofertas" class="btn btn-warning btn-lg fw-bold px-4 py-2 shadow-sm">Ver Ofertas Flash</a>
+        </div>
+    </section>
+
+    <section id="ofertas" class="py-5 bg-light-custom">
+        <div class="container py-3">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-danger display-6 position-relative d-inline-block section-title">🔥 ¡Ofertas Flash de la Semana! 🔥</h2>
+                <p class="text-muted mt-2">Descuentos brutales por tiempo limitado. ¡No los dejes escapar!</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-10 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow border-0 card-custom oferta-card animate-hover">
+                        <span class="etiqueta-descuento">-15%</span>
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=600" class="card-img-top grid-img" alt="Moto Deportiva">
+                        </div>
+                        <div class="card-body p-4 text-center">
+                            <h5 class="card-title fw-bold text-dark text-truncate">Moto Deportiva Nitro 300</h5>
+                            <div class="my-3">
+                                <span class="text-muted text-decoration-line-through me-2 fs-6">Antes: $4,500</span>
+                                <span class="h3 text-danger fw-black d-block mt-1">$3,825</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-warning btn-custom w-100 fw-bold py-2 shadow-sm" onclick="agregarAlCarrito('Moto Deportiva Nitro 300', 3825)">Aprovechar Oferta</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-10 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow border-0 card-custom oferta-card animate-hover">
+                        <span class="etiqueta-descuento">-30%</span>
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=600" class="card-img-top grid-img" alt="Casco Premium">
+                        </div>
+                        <div class="card-body p-4 text-center">
+                            <h5 class="card-title fw-bold text-dark text-truncate">Casco Integral Carbono</h5>
+                            <div class="my-3">
+                                <span class="text-muted text-decoration-line-through me-2 fs-6">Antes: $300</span>
+                                <span class="h3 text-danger fw-black d-block mt-1">$210</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-warning btn-custom w-100 fw-bold py-2 shadow-sm" onclick="agregarAlCarrito('Casco Integral Carbono', 210)">Aprovechar Oferta</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="motos" class="py-5 bg-white">
+        <div class="container py-3">
+            <div class="d-flex align-items-center justify-content-between mb-5 border-bottom pb-3">
+                <h2 class="fw-bold text-dark m-0">Catálogo de Motocicletas</h2>
+                <span class="badge bg-dark px-3 py-2 rounded-pill d-none d-sm-inline-block">Modelos 2026</span>
+            </div>
+            <div class="row g-4">
+                <div class="col-sm-6 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm card-custom animate-hover">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=600" class="card-img-top grid-img" alt="Moto Custom">
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="text-warning text-uppercase small fw-bold tracking-wider mb-1 d-block">Custom / Chopper</span>
+                            <h5 class="card-title fw-bold text-dark mb-3">Cruiser Custom 500cc</h5>
+                            <p class="h4 text-dark fw-black">$5,900</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-outline-dark btn-custom w-100 fw-semibold py-2" onclick="agregarAlCarrito('Cruiser Custom 500cc', 5900)">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm card-custom animate-hover">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?q=80&w=600" class="card-img-top grid-img" alt="Moto Scooter">
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="text-warning text-uppercase small fw-bold tracking-wider mb-1 d-block">Urbano</span>
+                            <h5 class="card-title fw-bold text-dark mb-3">Scooter Urbana 125cc</h5>
+                            <p class="h4 text-dark fw-black">$1,950</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-outline-dark btn-custom w-100 fw-semibold py-2" onclick="agregarAlCarrito('Scooter Urbana 125cc', 1950)">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm card-custom animate-hover">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1547619292-8816ee7cdd50?q=80&w=600" class="card-img-top grid-img" alt="Moto Enduro">
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="text-warning text-uppercase small fw-bold tracking-wider mb-1 d-block">Off-Road</span>
+                            <h5 class="card-title fw-bold text-dark mb-3">Enduro Cross 250cc</h5>
+                            <p class="h4 text-dark fw-black">$3,400</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-outline-dark btn-custom w-100 fw-semibold py-2" onclick="agregarAlCarrito('Enduro Cross 250cc', 3400)">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cascos" class="py-5 bg-light-custom">
+        <div class="container py-3">
+            <div class="d-flex align-items-center justify-content-between mb-5 border-bottom pb-3">
+                <h2 class="fw-bold text-dark m-0">Cascos y Accesorios</h2>
+                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold d-none d-sm-inline-block">Protección Premium</span>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-6 col-lg-5">
+                    <div class="card h-100 border-0 shadow-sm card-custom animate-hover">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?q=80&w=600" class="card-img-top grid-img" alt="Casco Modular">
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold text-dark mb-2">Casco Modular Sport</h5>
+                            <p class="text-muted small mb-3">Diseño aerodinámico con doble visor y ventilación optimizada.</p>
+                            <p class="h4 text-dark fw-black">$145</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-outline-dark btn-custom w-100 fw-semibold py-2" onclick="agregarAlCarrito('Casco Modular Mate', 145)">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-5">
+                    <div class="card h-100 border-0 shadow-sm card-custom animate-hover">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=600" class="card-img-top grid-img" alt="Casco Offroad">
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold text-dark mb-2">Casco Cross Pro Wild</h5>
+                            <p class="text-muted small mb-3">Ligero, ultra-resistente y diseñado para terrenos exigentes fuera de ruta.</p>
+                            <p class="h4 text-dark fw-black">$180</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <button class="btn btn-outline-dark btn-custom w-100 fw-semibold py-2" onclick="agregarAlCarrito('Casco Cross Pro Wild', 180)">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-center text-secondary py-4 border-top border-secondary-subtle">
+        <div class="container">
+            <p class="mb-1 text-light">&copy; 2026 <strong class="text-warning">Motorap</strong> - Todos los derechos reservados.</p>
+            <p class="small text-muted mb-0">La tienda número uno en motocicletas y equipamiento de alta calidad.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
